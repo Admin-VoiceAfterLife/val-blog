@@ -1,0 +1,13 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Pretty URLs already generated as /<slug>/index.html.
+# Light 404 fallback to the index.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 404

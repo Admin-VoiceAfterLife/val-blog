@@ -1,0 +1,12 @@
+{
+  "name": "val-blog",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.45.0",
+    "marked": "^12.0.2"
+  }
+}

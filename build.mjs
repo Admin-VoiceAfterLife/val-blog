@@ -168,6 +168,7 @@ function indexPage(list) {
 <ul class="postlist">
 ${list.map((a) => `
   <li>
+    ${a.image_url ? `<a href="/${esc(a.slug)}/"><img src="${esc(a.image_url)}" alt="${esc(a.image_alt || a.title)}" style="width:100%;max-height:220px;object-fit:cover;border-radius:8px;margin:0 0 12px;display:block"></a>` : ''}
     <div class="meta"><span class="pill">${esc(a.pillar || 'Legacy')}</span> · ${fmtDate(a.published_at || a.created_at)}</div>
     <h2><a href="/${esc(a.slug)}/">${esc(a.title)}</a></h2>
     ${a.excerpt ? `<p class="ex">${esc(a.excerpt)}</p>` : ''}
